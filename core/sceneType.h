@@ -1,0 +1,6 @@
+#ifndef SCENE_TYPE_H
+#define SCENE_TYPE_H
+
+enum class SceneType { MENU, DIFFICULTY_SELECT, CHARACTER_SELECT, MAP_SELECT, BATTLE };
+
+#endif
